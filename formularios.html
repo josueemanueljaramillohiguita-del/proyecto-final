@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingreso de Datos: Tablas ODS 4</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables CSS copiadas del index.html */
+        :root {
+            --color-primary: #0073B7; 
+            --color-pastel-primary: #5A8FCE; 
+            --color-accent: #FFC300; 
+            --color-text: #333333;
+            --color-background-soft: #EEF2FF; 
+            --color-background-light: #F9F9FF; 
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--color-text);
+        }
+        
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-text);
+            transition: all 0.3s ease;
+            font-weight: 700; 
+        }
+        .btn-primary:hover {
+            background-color: #ff5e00;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            color: var(--color-primary); 
+            font-weight: 900; 
+        }
+
+        /* Estilos específicos para formularios y resultados */
+        .form-container {
+            border-top: 5px solid var(--color-pastel-primary);
+        }
+        .form-container h2 {
+            color: var(--color-primary);
+        }
+        .resultado {
+            border-left: 5px solid #28a745; /* Verde de éxito */
+            background-color: #e2ffe8;
+            white-space: pre-wrap;
+            font-size: 0.9rem;
+        }
+        .resultado strong {
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+<body class="bg-[--color-background-soft]">
+
+    <header class="bg-[--color-primary] shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-black text-white">ODS 4: Ingreso de Datos</h1>
+            <nav class="space-x-4">
+                <a href="index.html" class="text-white hover:text-[#FFC300] transition duration-300">← Volver al ODS 4</a>
+                <a href="ods4.html" class="px-3 py-2 rounded-lg btn-primary font-bold">Consultar Metas</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="header-page" class="py-16 bg-[--color-pastel-primary] text-center text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl sm:text-5xl font-black mb-2 leading-tight">
+                Ingreso de Datos para Tablas Estructurales
+            </h2>
+            <p class="text-xl font-light max-w-3xl mx-auto">
+                los siguientes formularios son para el ingreso de datos en las tablas de la base de datos.
+            </p>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <h3 class="text-3xl section-title mb-8">Datos Ingresados (Frontend)</h3>
+        <div class="grid md:grid-cols-3 gap-6 mb-12">
+            <div id="resultados_metas" class="p-4 bg-white rounded-lg shadow-md">
+                <h4 class="text-lg font-bold text-[--color-primary] mb-2">✅ Metas Registradas</h4>
+            </div>
+            <div id="resultados_area_tecnica" class="p-4 bg-white rounded-lg shadow-md">
+                <h4 class="text-lg font-bold text-[--color-primary] mb-2">✅ Áreas Técnicas Registradas</h4>
+            </div>
+            <div id="resultados_indicadores" class="p-4 bg-white rounded-lg shadow-md">
+                <h4 class="text-lg font-bold text-[--color-primary] mb-2">✅ Indicadores Registrados</h4>
+            </div>
+        </div>
+
+        <hr class="my-10 border-gray-300">
+
+        <div class="form-container bg-white p-8 rounded-xl shadow-2xl mb-10">
+            <h2 class="text-3xl font-black mb-6">1. Registro de Meta</h2>
+            <form id="formMetas" class="space-y-4">
+                <div>
+                    <label for="meta_id" class="block text-sm font-bold mb-1">Meta ID (dato de tipo entero):</label>
+                    <input type="number" id="meta_id" name="meta_id" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <div>
+                    <label for="tipo_meta" class="block text-sm font-bold mb-1">Tipo Meta (tipo texto):</label>
+                    <input type="text" id="tipo_meta" name="tipo_meta" maxlength="15" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <div>
+                    <label for="titulo_corto" class="block text-sm font-bold mb-1">Título Corto (tipo texto):</label>
+                    <input type="text" id="titulo_corto" name="titulo_corto" maxlength="100" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <div>
+                    <label for="descripcion_completa" class="block text-sm font-bold mb-1">Descripción Completa (texto):</label>
+                    <textarea id="descripcion_completa" name="descripcion_completa" rows="4" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]"></textarea>
+                </div>
+
+                <div>
+                    <label for="porcentaje_avance_global" class="block text-sm font-bold mb-1">Porcentaje Avance Global (decimales):</label>
+                    <input type="number" id="porcentaje_avance_global" name="porcentaje_avance_global" step="0.01" min="0" max="100" value="0.00" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-lg text-lg btn-primary shadow-md">Guardar Meta</button>
+            </form>
+        </div>
+
+        <div class="form-container bg-white p-8 rounded-xl shadow-2xl mb-10">
+            <h2 class="text-3xl font-black mb-6">2. Registro de Área Técnica </h2>
+            <form id="formAreaTecnica" class="space-y-4">
+                
+                <div>
+                    <label for="nombre_area" class="block text-sm font-bold mb-1">Nombre Área (texto):</label>
+                    <input type="text" id="nombre_area" name="nombre_area" maxlength="50" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <div>
+                    <label for="prioridad" class="block text-sm font-bold mb-1">Prioridad (nivel):</label>
+                    <select id="prioridad" name="prioridad" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                        <option value="Alta">Alta</option>
+                        <option value="Media">Media</option>
+                        <option value="Baja">Baja</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="descripcion_relevancia" class="block text-sm font-bold mb-1">Descripción Relevancia (texto):</label>
+                    <textarea id="descripcion_relevancia" name="descripcion_relevancia" rows="4" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-lg text-lg btn-primary shadow-md">Guardar Área</button>
+            </form>
+        </div>
+
+        <div class="form-container bg-white p-8 rounded-xl shadow-2xl">
+            <h2 class="text-3xl font-black mb-6">3. Registro de Indicador Nacional </h2>
+            <form id="formIndicadores" class="space-y-4">
+                
+                <div>
+                    <label for="ind_meta_id" class="block text-sm font-bold mb-1">Meta ID (entero):</label>
+                    <input type="number" id="ind_meta_id" name="ind_meta_id" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <div>
+                    <label for="anio" class="block text-sm font-bold mb-1">Año (entero):</label>
+                    <input type="number" id="anio" name="anio" min="1900" max="2100" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div>
+                        <label for="valor_base" class="block text-sm font-bold mb-1">Valor Base (decimal):</label>
+                        <input type="number" id="valor_base" name="valor_base" step="0.01" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                    </div>
+                    <div>
+                        <label for="valor_actual" class="block text-sm font-bold mb-1">Valor Actual (decimal):</label>
+                        <input type="number" id="valor_actual" name="valor_actual" step="0.01" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                    </div>
+                    <div>
+                        <label for="meta_nacional" class="block text-sm font-bold mb-1">Meta Nacional (DECIMAL(10, 2) NOT NULL):</label>
+                        <input type="number" id="meta_nacional" name="meta_nacional" step="0.01" required class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="region" class="block text-sm font-bold mb-1">Región (texto):</label>
+                    <input type="text" id="region" name="region" maxlength="50" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-[--color-pastel-primary] focus:border-[--color-pastel-primary]">
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-lg text-lg btn-primary shadow-md">Guardar Indicador</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer class="bg-[#333333] py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p>&copy; 2025 Iniciativa ODS 4: Educación Sostenible. | Diseñado por el estudiante de Programación y Bases de Datos Josue Emanuel Jaramillo.</p>
+        </div>
+    </footer>
+    
+    <script>
+        /**
+         * Función genérica para manejar el envío de formularios y mostrar datos.
+         */
+        function handleFormSubmit(event, formId, resultadoId, titulo) {
+            event.preventDefault(); 
+
+            const form = document.getElementById(formId);
+            const formData = new FormData(form);
+            let output = `<strong>${titulo}</strong> (${new Date().toLocaleTimeString()}):\n`;
+
+            // Para simular los IDs auto-generados de area_tecnica e indicadores_nacionales
+            if (formId === 'formAreaTecnica') {
+                formData.set('area_id (Simulado)', Math.floor(Math.random() * 900) + 100);
+            } else if (formId === 'formIndicadores') {
+                formData.set('indicador_id (Simulado)', Math.floor(Math.random() * 900) + 100);
+            }
+
+            // Itera sobre los pares clave/valor del FormData y los añade al string
+            for (const [key, value] of formData.entries()) {
+                const label = key.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+                output += `- ${label}: ${value}\n`;
+            }
+
+            // Crea y estiliza el elemento de resultado
+            const resultadoDiv = document.createElement('div');
+            resultadoDiv.className = 'resultado mt-3 p-4 rounded-lg shadow-inner';
+            
+            const pre = document.createElement('pre');
+            pre.innerHTML = output;
+            resultadoDiv.appendChild(pre);
+
+            // Añade el nuevo resultado al contenedor correspondiente
+            const container = document.getElementById(resultadoId);
+            // Inserta el nuevo resultado al inicio para que se vea primero
+            container.insertBefore(resultadoDiv, container.children[1]); 
+            
+            // Limpiar el formulario
+            form.reset();
+        }
+
+        // --- Event Listeners para cada formulario ---
+
+        document.getElementById('formMetas').addEventListener('submit', function(event) {
+            handleFormSubmit(event, 'formMetas', 'resultados_metas', 'Nueva Meta');
+        });
+
+        document.getElementById('formAreaTecnica').addEventListener('submit', function(event) {
+            handleFormSubmit(event, 'formAreaTecnica', 'resultados_area_tecnica', 'Nueva Área Técnica');
+        });
+
+        document.getElementById('formIndicadores').addEventListener('submit', function(event) {
+            handleFormSubmit(event, 'formIndicadores', 'resultados_indicadores', 'Nuevo Indicador');
+        });
+    </script>
+
+</body>
+</html>

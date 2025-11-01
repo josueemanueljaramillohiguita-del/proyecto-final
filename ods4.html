@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía Interactiva: ODS 4 - Educación de Calidad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/phosphor-icons"></script>
+    
+    <style>
+         :root {
+            --color-accent: #FFC300; 
+            --color-text: #333333;
+        }
+
+        :root {
+            --color-ods4-blue: #0073B7; 
+            --color-ods4-light: #5A8FCE; 
+            --color-text-dark: #1F2937;
+            --color-background-soft: #EEF2FF;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-background-soft);
+        }
+
+
+        .goal-card {
+            background-color: white;
+            border-left: 6px solid var(--color-ods4-blue);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .goal-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .means-card {
+            border-left: 6px solid var(--color-ods4-light);
+            background-color: #F8FAFC; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .means-card:hover { 
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-title {
+            border-bottom: 4px solid var(--color-ods4-blue);
+            color: var(--color-ods4-blue);
+        }
+
+      
+        .tech-focus-box {
+            background-color: var(--color-ods4-blue);
+            color: white;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 1rem; 
+        }
+    </style>
+</head>
+    <header class="bg-[--color-primary] shadow-lg sticky top-0 z-10">
+        <div>
+     <a href="index.html" class="px-3 py-2 rounded-lg btn-primary font-bold">volver a inicio</a>
+            </nav>
+        </div>
+    </header>
+<body class="p-4 sm:p-10">
+
+    <div class="max-w-6xl mx-auto">
+
+        <header class="text-center mb-12 p-6 bg-white rounded-xl shadow-lg">
+            <h1 class="text-5xl font-black text-ods4-blue leading-tight">
+                ODS 4: Metas de la Educación de Calidad y la Formación Técnica
+            </h1>
+            <p class="text-xl text-gray-600 mt-2">Un vistazo a los 10 objetivos con énfasis en la preparación técnica y vocacional (Media Técnica).</p>
+        </header>
+
+
+        <h2 class="text-3xl font-extrabold category-title inline-block px-4 pb-1 mb-8">
+            Metas de Resultado
+        </h2>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+            <div class="goal-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-book-open-text text-3xl text-ods4-blue mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 1</h3>
+                </div>
+                <p class="font-medium text-gray-700">Educación Primaria y Secundaria</p>
+                <p class="text-sm text-gray-500 mt-1">Asegurar que todos los niños y niñas terminen la enseñanza primaria y secundaria gratuita, equitativa y de calidad.</p>
+            </div>
+
+
+            <div class="goal-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-baby text-3xl text-ods4-blue mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 2</h3>
+                </div>
+                <p class="font-medium text-gray-700">Desarrollo en la Primera Infancia</p>
+                <p class="text-sm text-gray-500 mt-1">Asegurar que todos los niños tengan acceso a servicios de desarrollo, atención y educación preescolar de calidad.</p>
+            </div>
+
+
+            <div class="goal-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-gear-six text-3xl text-ods4-blue mr-3"></i> 
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 3</h3>
+                </div>
+                <p class="font-medium text-gray-700">Educación Técnica, Profesional y Superior</p>
+                <p class="text-sm text-gray-500 mt-1">Asegurar el acceso igualitario a formación técnica, profesional y superior de calidad. Esto incluye la **Media Técnica** que articula la formación escolar con el mundo laboral o la educación post-secundaria.</p>
+            </div>
+
+            <div class="goal-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-desktop text-3xl text-ods4-blue mr-3"></i> 
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 4</h3>
+                </div>
+                <p class="font-medium text-gray-700">Competencias Técnicas y Digitales</p>
+                <p class="text-sm text-gray-500 mt-1">Aumentar el número de jóvenes y adultos con competencias técnicas y profesionales relevantes, especialmente en áreas de **STEM, TIC, y habilidades blandas** para el emprendimiento.</p>
+            </div>
+
+  
+            <div class="goal-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-users-three text-3xl text-ods4-blue mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 5</h3>
+                </div>
+                <p class="font-medium text-gray-700">Igualdad e Inclusión en la Formación Técnica</p>
+                <p class="text-sm text-gray-500 mt-1">Eliminar las disparidades de género y asegurar el acceso igualitario a la formación técnica y profesional para los vulnerables, incluidas las personas con discapacidad.</p>
+            </div>
+
+           
+            <div class="goal-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-lightbulb text-3xl text-ods4-blue mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 6</h3>
+                </div>
+                <p class="font-medium text-gray-700">Alfabetización y Nociones Básicas</p>
+                <p class="text-sm text-gray-500 mt-1">Asegurar que todos los jóvenes y una proporción considerable de adultos, sepan leer, escribir y tengan nociones básicas de aritmética y competencias digitales esenciales.</p>
+            </div>
+            
+         
+            <div class="goal-card p-6 rounded-xl shadow-md lg:col-span-1 lg:col-start-2">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-leaf text-3xl text-ods4-blue mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 7</h3>
+                </div>
+                <p class="font-medium text-gray-700">Educación para la Ciudadanía Mundial</p>
+                <p class="text-sm text-gray-500 mt-1">Asegurar que todos adquieran conocimientos para promover el desarrollo sostenible, los derechos humanos, la igualdad de género y la diversidad cultural.</p>
+            </div>
+
+        </div>
+
+      
+        <div class="tech-focus-box p-8 mt-16 mb-16 max-w-4xl mx-auto">
+            <div class="flex items-start">
+                <i class="ph-fill ph-wrench text-5xl flex-shrink-0 mr-5"></i>
+                <div>
+                    <h3 class="text-3xl font-black mb-3">Foco: El Rol Estratégico de la Media Técnica</h3>
+                    <p class="text-base leading-relaxed">
+                        La Media Técnica (o Formación Profesional en la Secundaria) es crucial para cumplir las Metas 4.3 y 4.4. Proporciona una ruta directa para que los jóvenes obtengan un título de bachillerato junto con una certificación técnica, permitiéndoles la **inserción laboral inmediata** o el paso a la **educación superior con bases prácticas sólidas**.
+                    </p>
+                    <ul class="list-disc ml-6 mt-3 text-sm font-medium opacity-90">
+                        <li>Articulación:Esfuerzos para vincular los programas escolares con instituciones de educación superior y empresas del sector productivo.</li>
+                        <li>Pertinencia Curricular: Adaptación de los programas de estudio a las demandas de los mercados emergentes (Ej. Energías renovables, Software, Biotecnología, Logística).</li>
+                        <li>Equipamiento: Inversión en laboratorios y talleres modernos para simular entornos de trabajo reales, haciendo la educación más práctica y relevante.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        
+        <h2 class="text-3xl font-extrabold category-title inline-block px-4 pb-1 mt-16 mb-8">
+            Metas de Medios de Implementación
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <div class="means-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-buildings text-3xl text-ods4-light mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 4.A</h3>
+                </div>
+                <p class="font-medium text-gray-700">Infraestructura y Tecnología</p>
+                <p class="text-sm text-gray-500 mt-1">Construir y adecuar escuelas que proporcionen entornos de aprendizaje seguros, inclusivos, y con acceso a **tecnología y equipamiento técnico moderno**.</p>
+            </div>
+
+            
+            <div class="means-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-money text-3xl text-ods4-light mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 4.B</h3>
+                </div>
+                <p class="font-medium text-gray-700">Expansión de Becas</p>
+                <p class="text-sm text-gray-500 mt-1">Aumentar considerablemente a nivel mundial el número de becas para la matrícula en educación superior, priorizando áreas técnicas y vocacionales.</p>
+            </div>
+
+            
+            <div class="means-card p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                    <i class="ph-fill ph-chalkboard-teacher text-3xl text-ods4-light mr-3"></i>
+                    <h3 class="text-2xl font-bold text-color-text-dark">Meta 4.C</h3>
+                </div>
+                <p class="font-medium text-gray-700">Docentes para la Formación Técnica</p>
+                <p class="text-sm text-gray-500 mt-1">Aumentar considerablemente la oferta de docentes calificados, especialmente aquellos especializados en áreas técnicas y de formación profesional.</p>
+            </div>
+        </div>
+
+        <footer class="text-center mt-16 text-gray-500 text-sm">
+            <p>Fuente de las Metas: (ODS 4) Objetivos De Desarrollo Sostenible orientado a "Educacion De Calidad"</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educación de Calidad: Base del Futuro Sostenible</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        
+        :root {
+            --color-primary: #0073B7; 
+            --color-pastel-primary: #5A8FCE; 
+            --color-accent: #FFC300; 
+            --color-text: #333333;
+            --color-background-soft: #EEF2FF; 
+            --color-background-light: #F9F9FF; 
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--color-text);
+        }
+        
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-text);
+            transition: all 0.3s ease;
+            font-weight: 700; 
+        }
+        .btn-primary:hover {
+            background-color: #ff5e00;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        #hero {
+            background-color: var(--color-pastel-primary); 
+            color: white;
+        }
+        #hero .text-accent { 
+            color: var(--color-accent);
+        }
+
+       
+        .section-title {
+            color: var(--color-primary); 
+            font-weight: 900; 
+        }
+
+       
+        .stat-card {
+            border-left: 5px solid var(--color-pastel-primary);
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+       
+        #compromiso {
+            background-color: var(--color-pastel-primary);
+        }
+        #compromiso h3, #compromiso p {
+            color: white; 
+        }
+
+     
+        @keyframes fadeInOut {
+            0% { opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        .fade-message {
+            animation: fadeInOut 5s ease-in-out forwards;
+        }
+
+     
+        .responsive-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 0.75rem; 
+        }
+    </style>
+</head>
+<body class="bg-[--color-background-light]">
+
+<header class="bg-[--color-primary] shadow-lg sticky top-0 z-10">
+    <div class="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+        <h1 class="text-2xl font-black text-white">ODS 4: Futuro Educativo</h1>
+        <nav class="space-x-4">
+            <a href="#ods4-detalles" class="text-white hover:text-[#FFC300] transition duration-300">¿Qué es el ODS 4?</a>
+            <a href="#problema" class="text-white hover:text-[#FFC300] transition duration-300">El Problema</a>
+            <a href="#datos" class="text-white hover:text-[#FFC300] transition duration-300">Cifras</a>
+            <a href="#soluciones" class="text-white hover:text-[#FFC300] transition duration-300">Acción</a>
+            <a href="formularios.html" class="text-white hover:text-[#FFC300] transition duration-300">Formulario</a>
+            <a href="https://www.un.org/sustainabledevelopment/es/education/" class="text-white hover:text-[#FFC300] transition duration-300">Visitar ODS4</a>
+            
+            <a href="#compromiso" class="px-3 py-2 rounded-lg btn-primary font-bold">¡Mi Compromiso!</a>
+            <a href="ods4.html" class="px-3 py-2 rounded-lg btn-primary font-bold">Consultar metas</a>
+        </nav>
+    </div>
+</header>
+    <section id="hero" class="py-20 sm:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl sm:text-7xl font-black mb-4 leading-tight">
+                La Educación de Calidad: <span class="text-accent">Base de Toda Solución</span>
+            </h2>
+            <p class="text-xl sm:text-2xl mb-8 font-light max-w-3xl mx-auto">
+                No se trata solo de asistir a clases. Se trata de una formación relevante, inclusiva y equitativa que prepara a las personas para los desafíos del mundo real.
+            </p>
+            <a href="#compromiso" class="px-8 py-4 rounded-full text-lg btn-primary shadow-xl">Actúa Ahora y Asume tu Rol</a>
+        </div>
+    </section>
+
+    <section id="ods4-detalles" class="py-16 bg-[--color-background-light]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl section-title text-center mb-12">Entendiendo el ODS 4: Educación de Calidad</h3>
+            
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-lg text-gray-700 mb-6">
+                        El Objetivo de Desarrollo Sostenible (ODS) número 4 es ambicioso: "Garantizar una educación inclusiva, equitativa y de calidad y promover oportunidades de aprendizaje durante toda la vida para todos". Es la piedra angular para erradicar la pobreza, mejorar la salud y construir sociedades más justas y pacíficas.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-6 font-medium">
+                        ¿Por qué es tan crucial? Una educación de calidad equipa a las personas con el conocimiento, las habilidades y los valores necesarios para alcanzar su máximo potencial. Reduce las desigualdades, fomenta la innovación y es fundamental para la transición hacia economías más sostenibles.
+                    </p>
+                    <h4 class="text-2xl font-bold text-[--color-primary] mb-4">Metas Clave del ODS 4 (Extractos de la ONU):</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>1. De aquí a 2030, asegurar que todas las niñas y todos los niños terminen la enseñanza primaria y secundaria gratuita, equitativa y de calidad y produzcan resultados de aprendizaje pertinentes y efectivos.</li>
+                        <li>2.De aquí a 2030, asegurar el acceso igualitario de todos los hombres y las mujeres a una formación técnica, profesional y superior de calidad, incluida la enseñanza universitaria.</li>
+                        <li>3.De aquí a 2030, aumentar considerablemente el número de jóvenes y adultos que tienen las competencias necesarias, en particular técnicas y profesionales, para el empleo, el trabajo decente y el emprendimiento.</li>
+                        <li>4.De aquí a 2030, asegurar que todos los alumnos adquieran los conocimientos y habilidades necesarios para promover el desarrollo sostenible, entre otras cosas, mediante la educación para el desarrollo sostenible y los estilos de vida sostenibles, los derechos humanos, la igualdad de género, la promoción de una cultura de paz y no violencia, la ciudadanía mundial y la valoración de la diversidad cultural.</li>
+                    </ul>
+                </div>
+                <div class="order-1 md:order-2 rounded-xl shadow-2xl overflow-hidden h-72 md:h-96">
+                    <img src="img/unnamed (1).jpg" alt="Gráfico o infografía del ODS 4 y sus metas" class="responsive-img">
+                </div>
+            </div>
+        </section>
+
+    <section id="problema" class="py-16 bg-[--color-background-light]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl section-title text-center mb-12">1. El Problema: Más Allá del Aula</h3>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <span class="text-5xl mr-3 text-[--color-pastel-primary]" role="img" aria-label="Tecnología Obsoleta">💻</span>
+                        <h6 class="text-2xl font-bold text-[--color-primary]">anticuado Curricular</h6>
+                    </div>
+                    <p class="text-gray-700">Muchos planes de estudio no evolucionan al ritmo de la tecnología. La falta de formación robusta en lógica de programación, pensamiento crítico y bases de datos deja a los estudiantes vulnerables en un mercado laboral digital. La educación debe ser futurista.</p>
+                </div>
+                
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <span class="text-5xl mr-3 text-[--color-pastel-primary]" role="img" aria-label="Acceso Desigual">🌍</span>
+                        <h4 class="text-2xl font-bold text-[--color-primary]">La Brecha de Acceso</h4>
+                    </div>
+                    <p class="text-gray-700">Aunque hay acceso físico, la verdadera calidad no es equitativa. Esto ocurre cuando la infraestructura, el material didáctico, o la capacitación de los profesores no son uniformes. La educación de élite debe ser la norma, no la excepción.</p>
+                </div>
+
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <span class="text-5xl mr-3 text-[--color-pastel-primary]" role="img" aria-label="Falta de Compromiso">🧘</span>
+                        <h4 class="text-2xl font-bold text-[--color-primary]">Baja Apropiación</h4>
+                    </div>
+                    <p class="text-gray-700">El problema principal es la actitud pasiva. Si el estudiante no toma consciencia de que la calidad educativa es su responsabilidad personal y no solo de la institución, el impacto del aprendizaje se reduce drásticamente. ¡Debes ser proactivo!</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="datos" class="py-16 bg-[--color-background-soft]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-4xl section-title mb-12">2. La Cruda Realidad en Cifras Globales</h3>
+            <p class="text-lg mb-10 max-w-3xl mx-auto text-gray-700">A pesar de los avances, la educación de calidad sigue siendo un desafío. Estos datos, según la ONU y UNESCO, nos obligan a actuar:</p>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                
+                <div class="stat-card bg-white p-6 rounded-lg shadow-md">
+                    <p class="text-6xl font-black text-[#FFC300]">53%</p>
+                    <p class="text-sm font-light text-gray-500 mt-2">de los niños en países de ingresos bajos y medios no pueden leer y comprender un texto simple a los 10 años.</p>
+                </div>
+
+                <div class="stat-card bg-white p-6 rounded-lg shadow-md">
+                    <p class="text-6xl font-black text-[#FFC300]">617M</p>
+                    <p class="text-sm font-light text-gray-500 mt-2">de niños y adolescentes no alcanzan niveles mínimos de competencia en lectura y matemáticas a nivel mundial.</p>
+                </div>
+
+                <div class="stat-card bg-white p-6 rounded-lg shadow-md">
+                    <p class="text-6xl font-black text-[#FFC300]">40%</p>
+                    <p class="text-sm font-light text-gray-500 mt-2">de los países con escasez de docentes no cuentan con paridad de género en la educación secundaria.</p>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500 mt-10 italic">Fuente: Naciones Unidas, datos del ODS 4.</p>
+            
+        </div>
+    </section>
+    
+    <section id="soluciones" class="py-16 bg-[--color-background-light]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl section-title text-center mb-12">3. El Camino a Seguir: Soluciones y Tu Rol</h3>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                
+                <div class="p-6 border-l-4 border-[--color-primary] bg-white rounded-lg shadow-md">
+                    <h4 class="text-2xl font-bold text-[--color-primary] mb-4">Soluciones Estructurales (Institucionales)</h4>
+                    <ul class="space-y-3 list-disc pl-5 text-gray-700">
+                        <li>Foco en Habilidades del Futuro: Aumentar la intensidad en materias como lógica de programación y bases de datos, preparando para la economía digital.</li>
+                        <li>Relevancia Transversal: Integrar la sostenibilidad, el pensamiento crítico y la ética en todas las áreas de estudio, no solo en un curso aislado.</li>
+                        <li>Inversión en Docentes: Garantizar la formación continua de los profesores en nuevas pedagogías y tecnologías.</li>
+                    </ul>
+                </div>
+                
+                    <div class="p-6 border-l-4 border-[#FFC300] bg-white rounded-lg shadow-lg">
+                    <h4 class="text-2xl font-bold text-[#FFC300] mb-4">Tu Acción Personal: Cómo Resolver el Problema</h4>
+                    <p class="text-gray-700 font-semibold mb-3">Como estudiante, tienes el poder de ser el motor del cambio. ¡Aprende a resolver el problema con estas acciones!</p>
+                    <ul class="space-y-3 list-disc pl-5 text-gray-700">
+                        <li>Sé Proactivo en la Programación: No te conformes con el material. Profundiza en los conceptos de lógica y algoritmos para ser un solucionador de problemas real.</li>
+                        <li>Tutoría entre Pares: Usa tus habilidades para ayudar a un compañero con dificultades en bases de datos o programación. Compartir conocimiento eleva la calidad general.</li>
+                        <li>Exige Relevancia: Pregunta a tus profesores cómo se aplica lo que aprendes (programación, bases de datos) a los Objetivos de Desarrollo Sostenible (ODS).</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <img  ><div class="mt-12 text-center">
+                <h4 class="text-3xl font-bold text-[--color-primary] mb-6">ESTE ES MI GRUPO DE TRABAJO</h4>
+                <div class="inline-block rounded-full overflow-hidden border-4 border-[--color-pastel-primary] shadow-xl">
+                    <img src="img/fto.jpg" alt="Jota, estudiante comprometido con el ODS 4" class="w-64 h-64 object-cover object-center">
+                </div>
+                <p class="text-lg text-gray-600 mt-4 max-w-2xl mx-auto">
+                    
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compromiso" class="py-20 text-center">
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-black text-white mb-4">4. Sella tu Compromiso con la Calidad</h3>
+            <p class="text-xl text-white mb-10 font-light">El cambio empieza en tu actitud diaria. Escribe tu pacto personal para ser un agente activo de la Educación de Calidad.</p>
+
+            <form id="pledgeForm" class="bg-white p-8 rounded-xl shadow-2xl">
+                <label for="pledgeText" class="block text-left text-lg font-bold mb-3 text-gray-700">Mi Compromiso con la Educación es...</label>
+                <textarea id="pledgeText" rows="4" required 
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-[--color-primary] focus:border-[--color-primary] transition duration-300"
+                    placeholder="Ejemplo: Me comprometo a dominar la lógica de programación para crear herramientas que fomenten el ODS 4 y a compartir mis conocimientos con mis compañeros."></textarea>
+                <button type="submit" class="w-full mt-6 py-3 rounded-lg text-lg btn-primary font-bold shadow-md">
+                    Asumo el Reto
+                </button>
+                <p id="pledgeMessage" class="text-left mt-4 text-[--color-primary] font-bold hidden opacity-0 transition duration-500">
+                    ✅ ¡Compromiso Sellado! El poder de la educación sostenible está en tus manos.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-[#333333] py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p>&copy; 2025 Iniciativa ODS 4: Educación Sostenible. | Diseñado por el estudiante de Programación y Bases de Datos Josue Emanuel Jaramillo.</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const pledgeForm = document.getElementById('pledgeForm');
+            const pledgeMessage = document.getElementById('pledgeMessage');
+            const pledgeText = document.getElementById('pledgeText');
+
+            pledgeForm.addEventListener('submit', (event) => {
+                event.preventDefault(); 
+                const compromiso = pledgeText.value.trim();
+
+                if (compromiso) {
+                    console.log("Compromiso registrado simbólicamente:", compromiso);
+
+                    
+                    pledgeMessage.classList.remove('hidden', 'opacity-0');
+                    pledgeMessage.classList.add('fade-message');
+                    
+                    
+                    const submitButton = pledgeForm.querySelector('button');
+                    submitButton.disabled = true;
+                    submitButton.textContent = '¡Compromiso Asumido!';
+                    pledgeText.value = '';
+
+                    
+                    setTimeout(() => {
+                        pledgeMessage.classList.add('hidden', 'opacity-0');
+                        pledgeMessage.classList.remove('fade-message');
+                        submitButton.disabled = false;
+                        submitButton.textContent = 'Asumo el Reto';
+                    }, 5000);
+
+                } else {
+
+                    console.error('El campo de compromiso no puede estar vacío.');
+                    pledgeText.focus();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
